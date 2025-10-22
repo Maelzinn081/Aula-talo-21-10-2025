@@ -1,0 +1,52 @@
+body { 
+    font-family: cursive;
+    font-size: large;
+    background: url('Sonic\ Usuario.jpg') no-repeat center center fixed;
+    background-size: cover;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80vh;
+    margin: 0;  
+}
+
+.container {
+    background-color: rgb(31, 30, 30);
+    padding: 60px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(3, 8, 255, 0.729);
+    width: 300px;
+}
+
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+p {
+    color: white;
+}
+
+button {
+    width: 50%;
+    padding: 8px;
+    border-radius: 8px;
+    background-color: royalblue;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+    margin: 15px;
+}
+
+input {
+    width: 50%;
+    padding: 5px;
+
+}
+
+
+
